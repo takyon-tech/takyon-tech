@@ -2,6 +2,8 @@
 
 We build **ADB**, a database and context engine for analytics and AI agents, and **Quipu OS**, an operating environment for people, applications and agents working together.
 
+[Try a context plan without an account](https://github.com/takyon-tech/adb#try-a-context-plan) · [Download the SDKs](https://github.com/takyon-tech/adb/blob/main/docs/downloads.md)
+
 ## ADB
 
 ADB stores data by column and runs analytical SQL in memory. An application can query the database directly or request a set of facts with the source evidence an agent needs for a task.
@@ -12,7 +14,7 @@ ADB stores data by column and runs analytical SQL in memory. An application can 
 | [ADB ACE](https://github.com/takyon-tech/adb-developers/blob/main/docs/context.md) | Computes context at request time, applies access and output limits, and records evidence. |
 | [ADB Observatory](https://github.com/takyon-tech/adb-developers/blob/main/docs/api.md) | Provides a shared workspace for queries, connections and context workflows over HTTPS. |
 
-**[Explore ADB](https://github.com/takyon-tech/adb)** · [Run your first query](https://github.com/takyon-tech/adb/blob/main/docs/start.md) · [Get the SDKs](https://github.com/takyon-tech/adb/blob/main/docs/downloads.md)
+[ADB Core Free](https://github.com/takyon-tech/adb/blob/main/docs/editions.md) runs locally with up to **1,000,000 user rows** per engine instance. The [setup guide](https://github.com/takyon-tech/adb/blob/main/docs/start.md) covers the separate runtime, your first SQL query and access to an Observatory workspace.
 
 ## Developer resources
 
