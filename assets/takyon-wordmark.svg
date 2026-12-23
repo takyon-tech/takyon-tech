@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 54" fill="none">
+  <title>Takyon</title>
+  <defs>
+    <linearGradient id="amber" x1="0" x2=".8" y1="0" y2="1">
+      <stop stop-color="#ffbd43"/>
+      <stop offset=".5" stop-color="#ff8900"/>
+      <stop offset="1" stop-color="#ff5700"/>
+    </linearGradient>
+  </defs>
+  <g fill="url(#amber)">
+    <path d="M44 46C39 50 33 52 27 52C12 52 1 41 1 27S12 1 27 1C39 1 49 8 55 18C58 24 58 30 56 34C52 32 50 29 47 24C42 16 35 12 27 12C19 12 13 19 13 27S19 40 27 40C31 40 34 39 37 37C39 41 41 44 44 46Z"/>
+    <path d="M50 7C55 3 61 1 68 1C82 1 94 12 94 27S82 52 68 52C56 52 46 45 40 35C37 29 37 23 39 19C43 21 45 24 48 29C53 37 60 41 68 41C76 41 82 34 82 27S76 12 68 12C64 12 61 13 58 15C56 12 53 9 50 7Z"/>
+  </g>
+  <g stroke="#fff" stroke-width="5.9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M115 14H144M129.5 14V36.5M146 36.5L161 15.5Q164 12 167 15.5L182 36.5M191 14V36.5M227 14L243 27L258 14M243 27V36.5M307 36.5V14L336 36.5V14"/>
+    <rect x="264" y="14" width="32.5" height="22.5" rx="11.25"/>
+  </g>
+  <path fill="#fff" d="M195 25Q195 23 198 22L213 13Q215 11 219 11H221Q224 12 221 14L202 25L222 37Q224 39 221 39H216Q214 39 212 38L197 28Q195 27 195 25Z"/>
+</svg>

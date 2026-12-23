@@ -1,10 +1,22 @@
-<h1><img src="https://raw.githubusercontent.com/takyon-tech/takyon-tech/main/assets/takyon.svg" align="center" width="54" alt=""> Takyon Technologies</h1>
+<h1>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/takyon-tech/takyon-tech/main/assets/takyon-wordmark.svg">
+    <img src="https://raw.githubusercontent.com/takyon-tech/takyon-tech/main/assets/takyon-wordmark-light.svg" width="252" alt="Takyon Technologies">
+  </picture>
+</h1>
 
 We build **ADB**, a database and context engine for analytics and AI agents, and **Quipu OS**, an operating environment for people, applications and agents working together.
 
 [Try a context plan without an account](https://github.com/takyon-tech/adb#try-a-context-plan) · [Download the SDKs](https://github.com/takyon-tech/adb/blob/main/docs/downloads.md)
 
-## ADB
+<h2>
+  <a href="https://github.com/takyon-tech/adb">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/takyon-tech/takyon-tech/main/assets/adb-wordmark.svg">
+      <img src="https://raw.githubusercontent.com/takyon-tech/takyon-tech/main/assets/adb-wordmark-light.svg" width="137" alt="ADB">
+    </picture>
+  </a>
+</h2>
 
 ADB stores data by column and runs analytical SQL in memory. An application can query the database directly or request a set of facts with the source evidence an agent needs for a task.
 
